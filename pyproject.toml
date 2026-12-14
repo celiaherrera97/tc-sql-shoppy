@@ -7,7 +7,9 @@ authors = [
     { name = "celiaherrera97", email = "celiaherreraperez@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 tc-sql-shoppy = "tc_sql_shoppy:main"
