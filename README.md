@@ -6,10 +6,10 @@ El proyecto comienza con una investigación basada en consultas SQL y continua c
 
 
 ## **Objetivos**  
--Practicar las consultas SQL para extraer información 
--Aprender el diseño de bases de datos relacionales
--Generar y validar datos sintéticos
--Trabajar con Google BigQuery como herramienta de análisis  de datos. 
+-Practicar las consultas SQL para extraer información  
+-Aprender el diseño de bases de datos relacionales  
+-Generar y validar datos sintéticos  
+-Trabajar con Google BigQuery como herramienta de análisis  de datos  
 
 ## **Tecnologías utilizadas**  
 
@@ -60,6 +60,6 @@ Faker
 
 ## **Autores**
 
--Adrián Pérez
--Robert Belchev
--Celia Herrera Pérez
+-Adrián Pérez  
+-Robert Belchev  
+-Celia Herrera Pérez  
