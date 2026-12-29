@@ -17,7 +17,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 | I · Murder Mystery | | | | |
 | II · Diseño del modelo | | | | |
 | II · Esquema SQL | | | | |
-| II · Datos sintéticos y tests | | | | |
+| II · Datos sintéticos y tests | Roebrt | 3 | 1 | En parte |
 | III · BigQuery | | | | |
 
 ## Registro de prompts
@@ -32,3 +32,22 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 - **Cambios:** qué modificasteis y por qué.
 - **Comprobación:** cómo verificasteis que funcionaba (un test de calidad, un cálculo a mano, el coste en BigQuery…).
 - **Decisión propia:** qué decidisteis vosotros.
+
+Parte Gernerar datos promtp 1
+- **Objetivo:** 
+Entender como resolver este ejericicio, algo que parecia sencillo se me escapa de mi conocimiento 
+
+- **Prompt:** 
+Dame los codigo de esta parte porque no he aprendido este parte aun
+
+- **Respuesta relevante:** 
+Me ayuda paso a elaborar el trabajo
+
+- **Cambios:** 
+Copiar el codigo, ya que, quiero repasar y avanzar con materia, y ademñas el trabajo EDA.
+
+- **Comprobación:**
+Funcionaba gracias a los test que hice posteriormente
+
+- **Decisión propia:** 
+Aceptar que no estoy tan fino en este tema y tenerlo en cuenta para repasar.
