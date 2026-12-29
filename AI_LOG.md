@@ -32,3 +32,11 @@ Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
 - **Cambios:** qué modificasteis y por qué.
 - **Comprobación:** cómo verificasteis que funcionaba (un test de calidad, un cálculo a mano, el coste en BigQuery…).
 - **Decisión propia:** qué decidisteis vosotros.
+
+
+Parte II Esquema SQL:
+Obejtivo: crear el esquema sql para que mi compañero pueda seguir
+prompt: "ahora si que necesito que me des el código porque no esto se me escapa" (di esta orden pro tiempo y no queria entorpecer el trabajo, dado que ya habiamos pasado una semanadesde la presentación del TC2 e iba estar una semana sin usar el ordenador, además de que no he podido estudiar a fondo este lenguaje aún)
+Respuesta: me dió la respuesta de el archivo de sql
+comprobración: el archivo funciona perfectamente
+Decisión propia: leer la respuesta y con más timepo entender el trbajo por parte y completo
