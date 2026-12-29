@@ -16,7 +16,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 |---|---|---|---|---|
 | I · Murder Mystery | | | | |
 | II · Diseño del modelo | | | | |
-| II · Esquema SQL | | | | |
+| II · Esquema SQL | Robert | 3 | 2 | En estos momentos no, ya que, no tengo los conocimientos tan avanzados, es decir, lo entiendo pero no podría solo |
 | II · Datos sintéticos y tests | | | | |
 | III · BigQuery | | | | |
 
